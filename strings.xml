@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Recent Apps iOS</string>
+    <string name="tile_label">Recientes iOS</string>
+    <string name="service_description">Muestra la pantalla de apps recientes estilo iPhone. Se usa para detectar qué app está abierta, capturar su vista previa y mostrar las tarjetas. No lee texto ni contraseñas y no envía nada a internet.</string>
+</resources>
